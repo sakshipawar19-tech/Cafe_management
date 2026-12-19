@@ -1,0 +1,6 @@
+pip install Django
+pip install djangorestframework
+pip install gunicorn
+pip install whitenoise
+pip install python-dotenv
+pip install mysqlclient
